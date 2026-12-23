@@ -8,12 +8,14 @@ package justeprix;
  *
  * @author carla
  */
-public class JustePrix {
+public class Main {
 
     /**
      * @param args the command line arguments
      */
     public static void main(String[] args) {
+        Jeux partie = new Jeux();
+        partie.lancer();
         // TODO code application logic here
     }
     
