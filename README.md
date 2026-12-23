@@ -21,5 +21,7 @@ création d'un jeux ou on doit deviner le nombre entre 1 et 100, on utilise GitH
 - GitHub
 
 ## Comment le lancer
-1. Ouvre un terminal à la racine du dépôt (`Juste-prix-`).
-2. ouvrir le jeux dans le terminal 
+1. Ouvrir Apache NetBeans.
+2. Aller dans le menu Team → Git → Clone
+3. Coller l'URL du dépôt GitHub
+4. 4. Cliquer sur Next > (laisser les champs User/Password vides), cocher la branche main, puis choisir le dossier de destination sur son ordinateur et cliquer sur Finish. 
